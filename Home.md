@@ -1,0 +1,2 @@
+## Alapvető funkciók:
+

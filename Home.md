@@ -1,6 +1,6 @@
 ## Alapvető funkciók:
 
-### Szereplők:
+### Szereplők
 
 * Végfelhasználók: akik "használják az appot":
     * Edzőtárs keresése: másik felhasználót keres

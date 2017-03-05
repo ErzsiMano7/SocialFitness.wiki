@@ -26,6 +26,9 @@
     * Felhasználók között
     * Felhasználó -> létesítmény irányba
     * Edző -> felhasználó között
+* Aktivitásmérés
+    * Google Fit könyvtár használata (testsúly, magasság lekérése)
+* Edzésterv meghatározása (testsúly, magasság alapján)
 
 ### Technikai részletek
 

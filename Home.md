@@ -36,4 +36,6 @@
 * Opcionális mobil alkalmazás
     * Főleg keresési funkciók
     * "Bármeddig bővíthető később"
+* Okosórával való összeköttetés
+    * pulzus, lépésszám mérése
 
